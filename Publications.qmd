@@ -38,11 +38,13 @@ Scientific impact derives through dozens of mechanisms ranging from effects on p
 
 ## In Review
 
-McKay S.K., Talchabhadel R., Lackey T., Lillycrop W.J., Van Der Eb M., Dugan K., Gharagozlou A., Kuennen T., Seamster E., Washington R., and Massey C. Cultivating a public-private-academic partnership for workforce development related to numerical models for water resource engineering applications. In preparation for *ASCE Journal of Civil Engineering Education*. 
+McKay S.K., Talchabhadel R., Lackey T., Lillycrop W.J., Van Der Eb M., Dugan K., Gharagozlou A., Kuennen T., Seamster E., Washington R., and Massey C. Cultivating a public-private-academic partnership for workforce development related to numerical models for water resource engineering applications. In preparation for *ASCE Journal of Civil Engineering Education*.
 
-McKay S.K., Hunter J., Ruff J., Burns M., Ackerman D., and Long M. Aligning multiple methods to inform integrated catchment planning in the Brewer Lake Watershed, Arkansas, USA. Submitted to *Water*. 
+McKay S.K., Hunter J., Ruff J., Burns M., Ackerman D., and Long M. Aligning multiple methods to inform integrated catchment planning in the Brewer Lake Watershed, Arkansas, USA. Submitted to *Water*.
 
-Stepchinski L.M., McKay S.K., and Menichino G.T. A tiered approach to developing function-based stream assessments. Submitted to *Journal of the American Water Resources Association*. 
+Stowe E., Bouska K., Ward N., Teran-Hidalgo S., and McKay S.K. Predicting Upper Mississippi River backwater fish presence from habitat conditions managers can forecast for restoration. Accepted at *Ecological Applications*.
+
+Stepchinski L.M., McKay S.K., and Menichino G.T. A tiered approach to developing function-based stream assessments. Submitted to *Journal of the American Water Resources Association*.
 
 Stepchinski L.M., McKay S.K., and Menichino G.T. A synthesis and inventory of stream functions. Submitted to *River Research and Applications*.
 
@@ -62,17 +64,17 @@ McKay S.K., Hernández-Abrams D.D., Allen S., Miller J., Weppler P., and Swannac
 
 ## Journal Papers
 
-44\. Scoggins, M., Burns M.J., Chee Y.E., Coleman R.A., Mazor R.D., McKay S.K., Murphy B.M., Porras A.A., and Russell K.L. 2026. Decision support tools for waterway managers: Spatially explicit data, models, engagement, and monitoring. Freshwater Science, https://doi.org/10.1086/742680. [pdf](publications/Scoggins et al. - 2026 - decision support tools.pdf)
+44\. Scoggins, M., Burns M.J., Chee Y.E., Coleman R.A., Mazor R.D., McKay S.K., Murphy B.M., Porras A.A., and Russell K.L. 2026. Decision support tools for waterway managers: Spatially explicit data, models, engagement, and monitoring. Freshwater Science, https://doi.org/10.1086/742680. [pdf](publications/Scoggins%20et%20al.%20-%202026%20-%20decision%20support%20tools.pdf)
 
-43\.  Irving K., Mathwin R., Kotalik C.J., Webb J.A., Walters D.M., Lovett S., McKay S.K., Torrens C.L., Olson J.R., and El Jack Z.A. 2026. Adaptive modeling to inform environmental management. *Environmental Management*, 76 (233), https://doi.org/10.1007/s00267-026-02550-w. [pdf](publications/Irving et al. - 2026 - adaptive modeling.pdf)
+43\. Irving K., Mathwin R., Kotalik C.J., Webb J.A., Walters D.M., Lovett S., McKay S.K., Torrens C.L., Olson J.R., and El Jack Z.A. 2026. Adaptive modeling to inform environmental management. *Environmental Management*, 76 (233), https://doi.org/10.1007/s00267-026-02550-w. [pdf](publications/Irving%20et%20al.%20-%202026%20-%20adaptive%20modeling.pdf)
 
 42\. Cushway K., Shaw C., McKay S.K., and Swannack T.M. Evaluating habitat suitability models with sensitivity and uncertainty analysis. *Environmental Modelling and Software*, 203, 106984, https://doi.org/10.1016/j.envsoft.2026.106984. [open access](https://www.sciencedirect.com/science/article/pii/S1364815226001313?via%3Dihub)
 
-41\. Jumani S., McKay S.K., Moberg T., Hoenke K., and Wenger S.J.  2026. Estimating the monetary costs of aging dam removals in the United States. *Environmental Challenges*, 23 (2026) 101472, https://doi.org/10.1016/j.envc.2026.101472. [open access](https://www.sciencedirect.com/science/article/pii/S2667010026000661?via%3Dihub) 
+41\. Jumani S., McKay S.K., Moberg T., Hoenke K., and Wenger S.J. 2026. Estimating the monetary costs of aging dam removals in the United States. *Environmental Challenges*, 23 (2026) 101472, https://doi.org/10.1016/j.envc.2026.101472. [open access](https://www.sciencedirect.com/science/article/pii/S2667010026000661?via%3Dihub)
 
 40\. Rack L.E., Freeman M.C., Cowie G., Yang C., McKay S.K., Craig L.S., and Wenger S.J. Developing environmental flows and metrics to quantify river ecosystem needs for regional water planning in Georgia, USA. *PLoS Water* 5(2): e0000445. https://doi.org/10.1371/journal.pwat.0000445. [open access](https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000445)
 
-39\. Corwin E., Reguero B.G., McKay S.K., Piercy C.D., Pontee N.I., Tomiczek T.T., Jameson T., Narayan S., Sridharan V.K., and Bledsoe B.P. 2026. Nature-based design standards: Past, present, and future. ASCE Open., 4(1): 04026002. [open access](https://doi.org/10.1061/AOMJAH.AOENG-0068). 
+39\. Corwin E., Reguero B.G., McKay S.K., Piercy C.D., Pontee N.I., Tomiczek T.T., Jameson T., Narayan S., Sridharan V.K., and Bledsoe B.P. 2026. Nature-based design standards: Past, present, and future. ASCE Open., 4(1): 04026002. [open access](https://doi.org/10.1061/AOMJAH.AOENG-0068).
 
 38\. Stepchinski L.M., McKay S.K., Harris A.E., and Menichino G.T. 2025. A review of stream assessment methods in the United States. *Journal of the American Water Resources Association*, http://dx.doi.org/10.1111/1752-1688.70056. [open access](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70056).
 
@@ -152,11 +154,11 @@ McKay S.K., Hernández-Abrams D.D., Allen S., Miller J., Weppler P., and Swannac
 
 ## Government Reports
 
-50.\ Wiest S.R., Shaw C., and McKay S.K. 2026. A web application for riparian models (WARM). [ERDC/TN EMRRP-RQ-7](https://erdc-library.erdc.dren.mil/items/41fd4681-c832-4aa2-9f76-f1f47b10ae49). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+50. Wiest S.R., Shaw C., and McKay S.K. 2026. A web application for riparian models (WARM). [ERDC/TN EMRRP-RQ-7](https://erdc-library.erdc.dren.mil/items/41fd4681-c832-4aa2-9f76-f1f47b10ae49). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
-49.\ McKay S.K., Wiest S.R., McFadden S., and Hawkins J.A. 2026. Riparian model evaluation in Beargrass Creek, Kentucky. [ERDC/TN EMRRP-RQ-8](https://erdc-library.erdc.dren.mil/items/bd7f5544-8968-4635-9d01-e9120c56430c). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+49. McKay S.K., Wiest S.R., McFadden S., and Hawkins J.A. 2026. Riparian model evaluation in Beargrass Creek, Kentucky. [ERDC/TN EMRRP-RQ-8](https://erdc-library.erdc.dren.mil/items/bd7f5544-8968-4635-9d01-e9120c56430c). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
-48.\ Stowe E.S., Hernandez-Abrams D.D., Harris A.E., Swannack T.M., Buenau K.E., Irving K., Jumani S., Porter M.D., Quintana V.M., Dougherty M.P., McCain K.N.S., Runyon K.R., Smith D.L., and McKay S.K. 2026. Updating ecological modeling within the US Army Corps of Engineers (USACE) : exploring innovative approaches and implementation strategies. [ERDC-EL TR-26-11](https://erdc-library.erdc.dren.mil/entities/publication/5fabc777-f104-4874-9346-76511c11c9b7). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+48. Stowe E.S., Hernandez-Abrams D.D., Harris A.E., Swannack T.M., Buenau K.E., Irving K., Jumani S., Porter M.D., Quintana V.M., Dougherty M.P., McCain K.N.S., Runyon K.R., Smith D.L., and McKay S.K. 2026. Updating ecological modeling within the US Army Corps of Engineers (USACE) : exploring innovative approaches and implementation strategies. [ERDC-EL TR-26-11](https://erdc-library.erdc.dren.mil/entities/publication/5fabc777-f104-4874-9346-76511c11c9b7). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
 47\. McKay S.K., Conyngham J.N., Killgore K.J., Smith D., Tripp S., Garvey J., Ward D., Goodwin R.A., Lai Y., Nestler J.M., Slack W.T., Lewis B.R., Katzenmeyer A.W., Collins J.A., George S.G., and Fischenich J.C. 2025. Assessing fish passage rates. [ERDC SR-25-9](https://erdc-library.erdc.dren.mil/items/ffe11f7f-17b6-4608-857a-fb3e2f86537f). U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
@@ -265,9 +267,9 @@ McKay S.K., Hernández-Abrams D.D., Allen S., Miller J., Weppler P., and Swannac
 
 This section includes book chapters, full-length conference proceeding papers, magazines, popular press, and model vignettes.
 
-32.\ Bisht, V., Ziter, C. D., Grimm, N. B., Berbés-Blázquez, M., Grabowski, Z., MacIvor, S., McKay, K., Kesling, J. R., Sauer, J., Tiernan, R., Diep, L., & McPhearson, T. (2026) United States & Canada Roadmap for Urban Nature-Based Solutions. In: The Global Roadmap for Urban Nature-Based Solutions. New York City, NY: NATURA. [open access](https://drive.google.com/file/d/18tXYDKH5JsBfZ6_bf-q0-p3CmQIAAWvr/view)
+32. Bisht, V., Ziter, C. D., Grimm, N. B., Berbés-Blázquez, M., Grabowski, Z., MacIvor, S., McKay, K., Kesling, J. R., Sauer, J., Tiernan, R., Diep, L., & McPhearson, T. (2026) United States & Canada Roadmap for Urban Nature-Based Solutions. In: The Global Roadmap for Urban Nature-Based Solutions. New York City, NY: NATURA. [open access](https://drive.google.com/file/d/18tXYDKH5JsBfZ6_bf-q0-p3CmQIAAWvr/view)
 
-31\. Cushway K.C., Rodriguez J., Foxfoot I.R., and McKay S.K. 2026. Ecological data visualization as a means to narrative building. *Encyclopedia of Ecology*, 3rd Edition. doi:10.1016/B978-0-443-21964-1.00125-7. [pdf](publications/Cushway et al. - 2026 - DataViz.pdf)
+31\. Cushway K.C., Rodriguez J., Foxfoot I.R., and McKay S.K. 2026. Ecological data visualization as a means to narrative building. *Encyclopedia of Ecology*, 3rd Edition. doi:10.1016/B978-0-443-21964-1.00125-7. [pdf](publications/Cushway%20et%20al.%20-%202026%20-%20DataViz.pdf)
 
 30\. McKay S.K., Hernández-Abrams D.D., and Cushway K.C. 2024. Package ‘ecorest’. [CRAN Reference Manual](https://cran.r-project.org/web/packages/ecorest/).
 
@@ -331,7 +333,7 @@ This section includes book chapters, full-length conference proceeding papers, m
 
 ## Unpublished, Internal Reports
 
-37\. Laurent W., Lamb N., McKay S.K., Bender C., Kauppila A., and Miller W. 2026. Regional sediment management decision support tool: User Manual, Version 1.0. Report to the ERDC Coastal and Hydraulics Laboratory. 
+37\. Laurent W., Lamb N., McKay S.K., Bender C., Kauppila A., and Miller W. 2026. Regional sediment management decision support tool: User Manual, Version 1.0. Report to the ERDC Coastal and Hydraulics Laboratory.
 
 36\. Long M., Hunter J., Ruff J., Burns M., Ackerman D., and McKay S.K. 2025. Brewer Lake watershed management plan. Report to the USACE Tulsa District. [download](https://conwaycorp.com/wp-content/uploads/2026/03/Brewer-Lake-Watershed-Management-Plan-Web.pdf)
 
